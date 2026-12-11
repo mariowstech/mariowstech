@@ -1,11 +1,10 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+mariow+%F0%9F%91%8B;Lead+Developer+of+hyadeOSS;Linux+Ricer%2C+Hardware+Modder+%26+Tinkerer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+mariow+%F0%9F%91%8B;Lead+Developer+of+hyadeOS;Linux+Ricer%2C+Hardware+Modder+%26+Tinkerer" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mariowstech&label=Profile%20Views&color=cba6f7&style=for-the-badge" alt="Profile Views" />
   <a href="https://hyadeOSS.github.io">
-    <img src="https://img.shields.io/badge/Project-mariowOS-89b4fa?style=for-the-badge&logo=windows-terminal&logoColor=1e1e2e" alt="hyadeOSS" />
+    <img src="https://img.shields.io/badge/Project-hyadeOS-89b4fa?style=for-the-badge&logo=windows-terminal&logoColor=1e1e2e" alt="hyadeOS" />
   </a>
   <a href="https://www.tiktok.com/@mariowstech">
     <img src="https://img.shields.io/badge/TikTok-@mariowstech-f38ba8?style=for-the-badge&logo=tiktok&logoColor=1e1e2e" alt="TikTok" />
